@@ -7,3 +7,8 @@
 - String, Class, Array
  + Có thể null
  + "string": 2 nháy là string - lưu chuỗi
+
+## var
+ + var x = 5;
+ + Tự chỉ định kiểu theo giá trị gán vào. Nên bắt buộc gán giá trị.
+ + Chỉ khai báo các biến cùng kiểu trong cùng var;
