@@ -9,6 +9,6 @@
  + "string": 2 nháy là string - lưu chuỗi
 
 ## var
- + var x = 5;
+ + var x = 5; // local variable type inference (suy luận kiểu biến cục bộ).
  + Tự chỉ định kiểu theo giá trị gán vào. Nên bắt buộc gán giá trị.
  + Chỉ khai báo các biến cùng kiểu trong cùng var;
