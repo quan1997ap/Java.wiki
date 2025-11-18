@@ -1,4 +1,5 @@
-## 1. super.animalSound(); // Call the parent method
+# 1. Supper
+### 1. super.animalSound(); // Call the parent method
 Dùng để gọi hàm của class cha mà k cần khởi tạo object của class cha.
 https://www.w3schools.com/java/java_super.asp
 ```
@@ -10,9 +11,7 @@ class Dog extends Animal {
 }
 ```
 
-
-
-## 2. super(); // Call parent constructor
+### 2. super(); // Call parent constructor
 
 ```
 class Dog extends Animal {
@@ -24,19 +23,19 @@ class Dog extends Animal {
 ```
 
 
-# Java modifier
+# 2.Java modifier
 
-## static 
+### static 
 This means you can call it without creating an object of the class.
 
-# Abstract class/ Abstract method
+### Abstract class/ Abstract method
 
 
-# Java Interface
+### Java Interface
 
 
 
-# Java Enums
+# 3.Java Enums
 enum Level {
   LOW,
   MEDIUM,
@@ -44,6 +43,6 @@ enum Level {
 }
 
 
-# Types of Errors in Java
+# 4.Types of Errors in Java
 <img width="832" height="164" alt="image" src="https://github.com/user-attachments/assets/ea1c1624-443f-430f-ba47-30d2b7f00141" />
 
